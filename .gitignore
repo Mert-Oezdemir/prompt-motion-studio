@@ -6,3 +6,6 @@ out/
 *.log
 public/media/*
 !public/media/.gitkeep
+
+# Runtime VFX render model
+public/active_vfx_model.glb

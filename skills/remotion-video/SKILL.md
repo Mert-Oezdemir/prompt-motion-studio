@@ -1,6 +1,6 @@
 ---
 name: remotion-video
-summary: Generate and render editable Remotion storyboards from user prompts
+description: Generate and render editable Remotion storyboards from user prompts
 ---
 
 # Video agent yönergesi

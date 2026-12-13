@@ -18,7 +18,7 @@ try {
   if (!output.toLowerCase().endsWith('.mp4')) throw new Error('Çıktı .mp4 olmalı.');
   mkdirSync(dirname(output), {recursive: true});
   const cli = resolve(root, 'node_modules', '@remotion', 'cli', 'remotion-cli.js');
-  const result = spawnSync(process.execPath, [cli, 'render', 'src/index.ts', ids[platform], output, '--codec=h264', '--pixel-format=yuv420p'], {cwd: root, stdio:'inherit'});
+  const result = spawnSync(process.execPath, [cli, 'render', 'src/index.ts', ids[platform], output, '--codec=h264', '--pixel-format=yuv420p', '--browser-executable=/usr/bin/google-chrome', '--chromium-options=--no-sandbox,--disable-dev-shm-usage', '--concurrency=4'], {cwd: root, stdio:'inherit'});
   if (result.error) throw result.error;
   if (result.status !== 0) process.exitCode = result.status ?? 1;
   else console.log('✓ Render tamamlandı: ' + output);
