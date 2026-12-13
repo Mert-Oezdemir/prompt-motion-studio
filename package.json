@@ -15,11 +15,11 @@
     "check": "npm run validate && npm run typecheck && npm test"
   },
   "dependencies": {
-    "@react-three/drei": "^9.117.3",
+    "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.17.10",
     "@react-three/postprocessing": "^2.16.3",
     "@react-three/rapier": "^1.5.0",
-    "@remotion/cli": "4.0.332",
+    "@remotion/cli": "4.0.549",
     "@remotion/three": "^4.0.332",
     "@theatre/core": "^0.7.2",
     "@types/three": "^0.169.0",
@@ -33,7 +33,7 @@
     "postprocessing": "^6.39.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "remotion": "4.0.332",
+    "remotion": "4.0.410",
     "simplex-noise": "^4.0.3",
     "three": "^0.169.0",
     "three-bvh-csg": "^0.0.19",
