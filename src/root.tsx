@@ -16,7 +16,7 @@ export const Root: React.FC = () => (
     <Composition id="YouTubeVideo" component={StoryVideo} durationInFrames={totalFrames}
       fps={project.fps} width={1920} height={1080} defaultProps={{project}} />
     <Composition id="ThreeVfx16x9" component={ThreeVfxShowcase} durationInFrames={72}
-      fps={24} width={1280} height={720}
+      fps={24} width={1920} height={1080}
       defaultProps={{title: 'OSMANLI MEKANİK DİŞLİ SİSTEMİ', subtitle: 'Blender 4.5 Prosedürel GLB + Three.js Bloom VFX', accentHex: '#D8A95B', glbFile: ''}} />
     <Composition id="ThreeVfx9x16" component={ThreeVfxShowcase} durationInFrames={72}
       fps={24} width={1080} height={1920}
